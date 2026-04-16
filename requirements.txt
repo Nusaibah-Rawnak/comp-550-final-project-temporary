@@ -1,0 +1,29 @@
+# Core NLP and Medical NLP
+medspacy
+quantulum3
+spacy
+scispacy
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_sm-0.5.4.tar.gz
+
+# API Clients
+openai
+google-generativeai
+anthropic
+requests
+
+# Data Manipulation and Analysis
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+
+# Data collection
+beautifulsoup4
+
+# Environment Management
+python-dotenv
+
+# Notebook support
+ipykernel
+notebook

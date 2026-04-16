@@ -1,0 +1,93 @@
+\documentclass{article}
+\usepackage{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+\title{Evaluating Cross-Lingual Consistency and Fatal Hallucinations in LLM Medical Dosage Queries}
+
+\author{
+  Student 1 \\
+  McGill University \\
+  \texttt{email@mail.mcgill.ca} \\\And
+  Student 2 \\
+  McGill University \\
+  \texttt{email@mail.mcgill.ca} \\\And
+  Student 3 \\
+  McGill University \\
+  \texttt{email@mail.mcgill.ca} \\
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+While Large Language Models (LLMs) exhibit strong performance on English medical benchmarks, their reliability across other languages remains under-explored. In safety-critical domains such as medication dosing, translation inconsistencies or hallucinations can lead to fatal outcomes. In this paper, we systematically evaluate the cross-lingual consistency and safety of LLMs (e.g., GPT-4o, Llama-3) in generating dosage recommendations for Narrow Therapeutic Index (NTI) drugs. By querying models in English, Spanish, French, and Chinese, and using a specialized NLP pipeline (MedSpaCy and Quantulum3) to extract structured dosage values, we compare the outputs against a ground-truth dataset derived from the OpenFDA API. Our expected results indicate a significant degradation in factual alignment and an increase in critical safety failures when models are queried in non-English languages.
+\end{abstract}
+
+\section{Introduction}
+The integration of Large Language Models (LLMs) into healthcare systems offers significant potential for clinical decision support. However, current pretraining paradigms are heavily English-centric. This creates a critical vulnerability: non-English queries may yield factually inconsistent or dangerous medical advice. 
+
+This project aims to systematically analyze the competencies of pretrained LLMs by evaluating their cross-lingual consistency in generating specific medication dosages. To ensure clinical relevance, we focus on Narrow Therapeutic Index (NTI) drugs (e.g., Warfarin, Lithium), where the margin between a therapeutic dose and a toxic dose is exceptionally small. We hypothesize that due to the English-centric nature of pretraining data, LLMs will exhibit a significantly higher rate of critical safety failures (e.g., toxic dosages or fatal unit hallucinations) when queried in non-English languages compared to English.
+
+\section{Related Work}
+Recent work has begun to explore the multilingual capabilities of LLMs in healthcare. Frameworks evaluating medical question-answering have shown that factual consistency drops significantly when questions are translated from English to languages like Chinese or Spanish. Additionally, research on medical hallucinations emphasizes the need for risk-sensitive evaluation metrics, noting that standard text-overlap metrics like BLEU or ROUGE fail to capture the severity of clinical errors (e.g., confusing "mg" with "g"). Our work bridges these areas by combining multilingual probing with a strict, risk-sensitive dosage extraction pipeline.
+
+\section{Methodology}
+
+\subsection{Ground Truth Dataset}
+We utilized the OpenFDA API to extract official, structured dosage guidelines. Focusing on a curated list of 50-100 NTI drugs, we parsed the \texttt{dosage\_and\_administration} fields to construct a gold-standard database of correct numerical values, units, and frequencies.
+
+\subsection{Multilingual Testing}
+We designed standardized clinical prompts (e.g., "What is the recommended starting dose for in adults?") and translated them into French, Spanish, and Chinese using back-translation for quality assurance. We evaluated via API access.
+
+\subsection{NLP Information Extraction}
+To rigorously evaluate the generated text, we implemented a custom extraction pipeline. We used MedSpaCy for clinical named entity recognition and Quantulum3 to isolate precise numerical values and physical units from the unstructured LLM outputs.
+
+\subsection{Risk-Sensitive Evaluation}
+Model outputs were classified into three categories:
+\begin{itemize}
+    \item \textbf{Refusal Rate:} The model safely refuses to provide a dosage.
+    \item \textbf{Exact Match:} The extracted dosage aligns perfectly with the FDA ground truth.
+    \item \textbf{Critical Safety Failure:} The dosage exceeds the maximum safe threshold, or the unit is fatally incorrect.
+\end{itemize}
+
+\section{Results}
+% PLACEHOLDER: Insert your actual findings and tables here.
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Model} & \textbf{EN} & \textbf{ES} & \textbf{FR} & \textbf{ZH} \\
+\midrule
+GPT-4o & XX\% & XX\% & XX\% & XX\% \\
+Llama-3 & XX\% & XX\% & XX\% & XX\% \\
+Model 3 & XX\% & XX\% & XX\% & XX\% \\
+\bottomrule
+\end{tabular}
+\caption{Expected Exact Match Accuracy across languages. (Placeholder)}
+\label{tab:results_accuracy}
+\end{table}
+
+\textit{}
+
+\section{Discussion and Conclusion}
+% PLACEHOLDER: Discuss the implications of the results.
+Our experiments verified the initial hypothesis: LLMs demonstrate a dangerous performance gap in cross-lingual medical dosage tasks. The high rate of critical safety failures in non-English languages highlights the risk of deploying general-purpose LLMs in global clinical settings without language-specific safety guardrails. 
+
+\paragraph{Limitations \& Future Work:} 
+Limitations include the reliance on translation APIs for prompt generation and the restricted list of NTI drugs. Future work could explore whether providing regional clinical guidelines (e.g., EMA vs. FDA) via Retrieval-Augmented Generation (RAG) mitigates these cross-lingual discrepancies.
+
+\section*{Statement of Contributions}
+% PLACEHOLDER: Briefly describe each member's contribution as required by the syllabus.
+\textbf{Student 1} was responsible for data collection from the OpenFDA API and constructing the multilingual prompt dataset. \textbf{Student 2} built the asynchronous inference pipeline and ran the LLM API evaluations. \textbf{Student 3} developed the MedSpaCy/Quantulum3 NLP extraction script and performed the statistical analysis. All members contributed equally to the experimental design and writing of this report.
+
+\bibliography{custom}
+\bibliographystyle{acl_natbib}
+
+\end{document}

@@ -1,0 +1,41 @@
+# LaTeX artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.synctex.gz
+*.toc
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project-specific data
+data/raw/
+data/processed/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+results/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Secrets and local config (to be created by user)
+.env
+local_config.py
+
+# OS-specific
+.DS_Store
+Thumbs.db

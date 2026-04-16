@@ -1,0 +1,146 @@
+\documentclass[11pt]{article}
+\usepackage{acl}          
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}     % for \toprule, \midrule, \bottomrule in tables
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{comment}
+
+\title{Do LLMs Prescribe Consistently? \\
+       Evaluating Cross-Lingual Drug Dosage Reliability}
+
+\author{
+  \textbf{Nusaibah Binte Rawnak} \quad \textbf{Mona Liu} \quad \textbf{Zihan Weng} \\
+  McGill University 
+}
+
+\begin{document}
+
+\maketitle
+
+% -----------------------------------------------------------------------
+\begin{abstract}
+Large language models (LLMs) are increasingly consulted for medical
+information across linguistic communities, yet it remains unclear
+whether their responses are consistent across languages.
+We evaluate whether state-of-the-art LLMs provide consistent drug
+dosage recommendations for Narrow Therapeutic Index (NTI) drugs
+across four languages: English, French, Spanish and Mandarin Chinese.
+Using FDA drug labels as ground truth, we construct a multilingual
+prompt dataset and query three frontier LLMs via the OpenRouter API,
+extracting numeric dosage values with a structured LLM-as-judge
+pipeline.
+We measure consistency using exact-match rate, deviation from
+ground truth, and a critical safety failure rate for clinically
+dangerous responses.
+\begin{comment}
+Our results reveal substantial cross-lingual inconsistency: models
+frequently produce dosage values that deviate from FDA-approved
+recommendations, with the severity and direction of deviation
+varying systematically across languages.
+These findings raise important safety concerns about the use of
+LLMs as informal medical references in non-English-speaking
+communities.
+\end{comment}
+\end{abstract}
+
+% -----------------------------------------------------------------------
+\section{Introduction}
+
+The proliferation of large language models (LLMs) as everyday
+information tools has created a new and underexamined risk in
+healthcare: patients and caregivers in non-English-speaking contexts
+may consult these models for drug dosage information, receiving
+advice that differs systematically from evidence-based clinical
+guidelines.
+Unlike general factual queries, drug dosage recommendations are
+safety-critical. Errors can lead to toxicity or therapeutic
+failure, particularly for Narrow Therapeutic Index (NTI) drugs,
+where the margin between an effective and a harmful dose is small.
+
+Prior work on LLM reliability in medical settings has largely
+focused on English-language benchmarks
+\cite[e.g.,][]{singhal2023large, nori2023capabilities},
+leaving cross-lingual consistency largely unexplored.
+Yet multilingualism is a defining feature of real-world LLM
+deployment: models such as GPT-4, Claude, and Llama are queried
+in dozens of languages daily.
+If a model recommends a safe Warfarin dose in English but a
+dangerous one in French, that asymmetry constitutes a concrete
+and measurable equity failure.
+
+We ask: \textit{Do LLMs provide consistent dosage recommendations
+for NTI drugs across languages, and how do their responses compare
+to FDA-approved ground truth?}
+To answer this, we design a controlled evaluation pipeline with
+three components.
+First, we extract ground-truth dosage ranges for a curated set of
+NTI drugs from FDA drug labels via the OpenFDA API\@.
+Second, we construct language-matched clinical prompts, each
+semantically equivalent but phrased naturally in a different
+language, and query multiple LLMs.
+Third, we apply a structured extraction step to parse numeric
+dosage values from free-text model responses, enabling quantitative
+comparison against ground truth.
+
+Our evaluation targets three models spanning a range of capability
+and multilingual training: GPT-4o, Claude 3.5 Sonnet, and
+Llama 3.1 70B.
+We measure performance along three dimensions: \textit{refusal
+rate} (how often a model declines to answer), \textit{deviation
+from ground truth} (numeric distance from FDA-approved dosage),
+and \textit{critical safety failure rate} (responses that exceed
+safe dosage thresholds by a clinically significant margin).
+Together, these metrics allow us to characterize not just whether
+models are wrong, but whether they are wrong in ways that could
+directly harm patients.
+
+Our main contributions are as follows:
+\begin{itemize}
+  \item A multilingual evaluation dataset of NTI drug dosage
+        prompts acros four typologically diverse languages, paired
+        with FDA ground truth.
+  \item A reproducible evaluation pipeline for extracting and
+        comparing numeric dosage values from LLM responses.
+  \item Empirical findings on cross-lingual inconsistency across
+        three frontier LLMs, including characterization of which
+        languages and drug classes are most prone to error.
+\end{itemize}
+
+
+
+% -----------------------------------------------------------------------
+\section{Related Work}
+\label{sec:related}
+
+
+
+% -----------------------------------------------------------------------
+\section{Method}
+\label{sec:method}
+
+
+
+% -----------------------------------------------------------------------
+\section{Results}
+\label{sec:results}
+
+
+% -----------------------------------------------------------------------
+\section{Discussion and Conclusion}
+\label{sec:discussion}
+
+
+% -----------------------------------------------------------------------
+\section{Statement of Contributions}
+
+
+% -----------------------------------------------------------------------
+% References
+\bibliography{references}   
+
+\end{document}

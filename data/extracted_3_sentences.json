@@ -1,0 +1,772 @@
+{
+    "Abemaciclib": {
+        "adult_dose": "The dosage for adults is 150 mg twice daily or 200 mg twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 400 mg"
+    },
+    "Acalabrutinib": {
+        "adult_dose": "The dosage for adults is 100 mg orally approximately every 12 hours",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 200 mg"
+    },
+    "Alectinib": {
+        "adult_dose": "The dosage for adults is 600 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1200 mg"
+    },
+    "Alemtuzumab": {
+        "adult_dose": "The dosage for adults is 30 mg/day three times per week",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 30 mg/day"
+    },
+    "Alpelisib": {
+        "adult_dose": "The dosage for adult patients is 250 mg taken orally once daily",
+        "child_dose": "The dosage for pediatric patients (2 to less than 18 years of age) is 50 mg taken orally once daily",
+        "max_daily_dose": ""
+    },
+    "Amikacin": {
+        "adult_dose": "The dosage for adults is 15 mg/kg/day divided into 2 or 3 equal doses",
+        "child_dose": "The dosage for children is 15 mg/kg/day divided into 2 or 3 equal doses",
+        "max_daily_dose": ""
+    },
+    "Amiodarone": {
+        "adult_dose": "The dosage for adults is 800 to 1600 mg/day",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1600 mg/day"
+    },
+    "Amitriptyline": {
+        "adult_dose": "The dosage for adults is 75 mg of amitriptyline hydrochloride a day in divided doses",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Amoxapine": {
+        "adult_dose": "The dosage for adults is 50 mg two or three times daily.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 300 mg daily."
+    },
+    "Amphotericin B": {
+        "adult_dose": "The dosage for adults is 550 mg every 12 hours or 275 mg every 6 to 8 hours",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1375 mg"
+    },
+    "Anagrelide": {
+        "adult_dose": "The dosage for adults is 0.5 mg four times a day or 1 mg twice a day.",
+        "child_dose": "The dosage for children is 0.5 mg daily.",
+        "max_daily_dose": ""
+    },
+    "Argatroban": {
+        "adult_dose": "The dosage for adults is 2 mcg/kg/min or 25 mcg/kg/min with a 350 mcg/kg bolus",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Asparaginase Erwinia chrysanthemi": {
+        "adult_dose": "The dosage for adults is 25,000 international units/m 2",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Asparaginase Escherichia coli": {
+        "adult_dose": "The dosage for adults is one to two drops every two to four hours for conjunctivitis, or one to two drops every 30 minutes for corneal ulcers",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Atezolizumab": {
+        "adult_dose": "The dosage for adults is 840 mg every 2 weeks or 1200 mg every 3 weeks or 1680 mg every 4 weeks",
+        "child_dose": "The dosage for pediatric patients 2 years of age and older is 15 mg/kg (up to a maximum 1200 mg) every 3 weeks",
+        "max_daily_dose": ""
+    },
+    "Avelumab": {
+        "adult_dose": "The dosage for adults is 800 mg administered as an intravenous infusion over 60 minutes every 2 weeks",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Axitinib": {
+        "adult_dose": "The dosage for adults is 5 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Azacitidine": {
+        "adult_dose": "The dosage for adults is 75 mg/m 2 daily for 7 days",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 75 mg/m 2"
+    },
+    "Belinostat": {
+        "adult_dose": "The dosage for adults is 1,000 mg/m 2 administered over 30 minutes by intravenous infusion once daily on days 1 through 5 of a 21-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1,000 mg/m 2"
+    },
+    "Bendamustine": {
+        "adult_dose": "The dosage for adults is 120 mg/m 2 administered intravenously over 60 minutes on days 1 and 2 of a 21-day cycle",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Bevacizumab": {
+        "adult_dose": "The dosage for adults is 5 mg/kg every 2 weeks, 15 mg/kg every 3 weeks, or 10 mg/kg every 2 weeks depending on indication.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Bicalutamide": {
+        "adult_dose": "The dosage for adults is one 50 mg tablet once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 50 mg"
+    },
+    "Binimetinib": {
+        "adult_dose": "The dosage for adults is 45 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 90 mg"
+    },
+    "Bortezomib": {
+        "adult_dose": "The dosage for adults is 1.3 mg/m2",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Bosutinib": {
+        "adult_dose": "The dosage for adult patients with newly-diagnosed CP Ph+ CML is 400 mg orally once daily with food and the dosage for adult patients with CP, AP, or BP Ph+ CML with resistance or intolerance to prior therapy is 500 mg orally once daily with food.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Brentuximab vedotin": {
+        "adult_dose": "The dosage for adults 12 years and older who weigh greater than 40 kg is 395 mg/4,800 units every 3 weeks or 790 mg/9,600 units every 6 weeks",
+        "child_dose": "The dosage for children 12 years and older who weigh greater than 40 kg is 395 mg/4,800 units every 3 weeks or 790 mg/9,600 units every 6 weeks",
+        "max_daily_dose": ""
+    },
+    "Brigatinib": {
+        "adult_dose": "The dosage for adults is 90 mg orally once daily for the first 7 days; then increase the dose to 180 mg orally once daily.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 180 mg."
+    },
+    "Busulfan": {
+        "adult_dose": "The dosage for adults is 0.8 mg per kg of ideal body weight or actual body weight, whichever is lower, administered intravenously via a central venous catheter as a two-hour infusion every six hours for four consecutive days for a total of 16 doses",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Cabazitaxel": {
+        "adult_dose": "The dosage for adults is 20 mg/m2 administered every three weeks in combination with oral prednisone 10 mg administered daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Cabergoline": {
+        "adult_dose": "The dosage for adults is 0.25 mg twice a week",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Cabozantinib": {
+        "adult_dose": "The dosage for adults is 140 mg orally, once daily.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Capecitabine": {
+        "adult_dose": "The dosage for adults is 1,250 mg/m 2 orally twice daily as a single agent or 1,000 mg/m 2 orally twice daily in combination with oxaliplatin or 825 mg/m 2 orally twice daily with radiation therapy.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Carbamazepine": {
+        "adult_dose": "The dosage for adults is 200 mg twice a day (400 mg/day)",
+        "child_dose": "The dosage for children is 10-20 mg/kg/day twice a day or 3 times of day (under 6 yr) and 100 mg twice a day (200 mg/day) (6-12 yr)",
+        "max_daily_dose": "The maximum daily dose is 1600 mg/24 hr"
+    },
+    "Carfilzomib": {
+        "adult_dose": "The dosage for adults is 20/70 mg/m 2 (30-minute infusion)",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Carmustine": {
+        "adult_dose": "The dosage for adults is 150 to 200 mg/m 2 intravenously every 6 weeks",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Cemiplimab": {
+        "adult_dose": "The dosage for adults with metastatic cutaneous squamous cell carcinoma (mcscc) or locally advanced cscc (lacscc) is 350 mg every 3 weeks",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Ceritinib": {
+        "adult_dose": "The dosage for adults is 450 mg orally once daily with food",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 450 mg"
+    },
+    "Cetuximab": {
+        "adult_dose": "The dosage for adults is 400 mg/m2 as an initial dose followed by 250 mg/m2 weekly or 500 mg/m2 biweekly",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Chloramphenicol succinate": {
+        "adult_dose": "The dosage for adults is 1 mg twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 2 mg"
+    },
+    "Cisplatin": {
+        "adult_dose": "The dosage for adults is 50 mg/m 2 per cycle",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Clofarabine": {
+        "adult_dose": "",
+        "child_dose": "The dosage for children is 52 mg/m2 as an intravenous infusion over 2 hours daily for 5 consecutive days",
+        "max_daily_dose": ""
+    },
+    "Clomipramine": {
+        "adult_dose": "The dosage for adults is 25 mg daily",
+        "child_dose": "The dosage for children and adolescents is 25 mg daily",
+        "max_daily_dose": "The maximum daily dose is 3 mg/kg or 100 mg, whichever is smaller"
+    },
+    "Clonidine": {
+        "adult_dose": "The dosage for adults is 0.1 mg twice daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Cobimetinib": {
+        "adult_dose": "The dosage for adults is 60 mg orally once daily for the first 21 days of each 28-day cycle",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 60 mg"
+    },
+    "Crizotinib": {
+        "adult_dose": "The dosage for adults is 250 mg orally twice daily",
+        "child_dose": "The dosage for children is 280 mg/m 2 orally twice daily",
+        "max_daily_dose": ""
+    },
+    "Cyclophosphamide": {
+        "adult_dose": "The dosage for adults is 40 mg per kg to 50 mg per kg intravenously or 1 mg per kg per day to 5 mg per kg per day orally",
+        "child_dose": "The dosage for children is 40 mg per kg to 50 mg per kg intravenously, 1 mg per kg per day to 5 mg per kg per day orally, or 2 mg per kg orally once daily",
+        "max_daily_dose": ""
+    },
+    "Cyclosporine": {
+        "adult_dose": "The dosage for adults is one drop in each eye twice a day",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is two drops per eye"
+    },
+    "Dabrafenib": {
+        "adult_dose": "The dosage for adults is 150 mg orally twice daily",
+        "child_dose": "The dosage for children is based on body weight",
+        "max_daily_dose": ""
+    },
+    "Dacarbazine": {
+        "adult_dose": "The dosage for adults is 2 to 4.5 mg/kg/day for 10 days or 250 mg/square meter body surface/day i.v. or 150 mg/square meter body surface/day for 5 days",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Dacomitinib": {
+        "adult_dose": "The dosage for adults is 45 mg orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 45 mg"
+    },
+    "Dactinomycin": {
+        "adult_dose": "The dosage for adults is 45 mcg/kg intravenously once every 3 to 6 weeks, 15 mcg/kg intravenously once daily for 5 days every 3 to 9 weeks, 1,250 mcg/m2 intravenously once every 3 weeks, 1,000 mcg/m2 intravenously every 3 weeks, and 12 mcg/kg intravenously daily for 5 days",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Dalfampridine": {
+        "adult_dose": "The dosage for adults is 10 mg twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 20 mg"
+    },
+    "Daratumumab": {
+        "adult_dose": "The dosage for adults is 1,800 mg daratumumab and 30,000 units hyaluronidase",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1,800 mg daratumumab and 30,000 units hyaluronidase"
+    },
+    "Dasatinib": {
+        "adult_dose": "The dosage for adults is 100 mg orally once daily for chronic phase CML and 140 mg orally once daily for accelerated phase CML, myeloid or lymphoid blast phase CML, or Ph+ ALL",
+        "child_dose": "The dosage for children is based on body weight",
+        "max_daily_dose": ""
+    },
+    "Dinutuximab": {
+        "adult_dose": "The dosage for adults is 17.5 mg/m2/day",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 17.5 mg/m2"
+    },
+    "Docetaxel": {
+        "adult_dose": "The dosage for adults is 60 mg/m 2 to 100 mg/m 2",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Dofetilide": {
+        "adult_dose": "The dosage for adults is 500 mcg twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1000 mcg"
+    },
+    "Doxorubicin": {
+        "adult_dose": "The dosage for adults is 60 mg/m2 to 75 mg/m2 as a single agent or 40 mg/m2 to 75 mg/m2 in combination",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Dronedarone": {
+        "adult_dose": "The dosage for adults is 400 mg twice daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Elotuzumab": {
+        "adult_dose": "The dosage for adults is 10 mg/kg administered intravenously every week for the first two cycles and every 2 weeks thereafter.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Enasidenib": {
+        "adult_dose": "The dosage for adults is 100 mg taken orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 100 mg"
+    },
+    "Entrectinib": {
+        "adult_dose": "The dosage for adults is 600 mg orally once daily.",
+        "child_dose": "The dosage for children is based on age and body surface area as shown in the table.",
+        "max_daily_dose": "The maximum daily dose is 600 mg."
+    },
+    "Epirubicin": {
+        "adult_dose": "The dosage for adults is 100 to 120 mg/m 2",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 120 mg/m 2"
+    },
+    "Erdafitinib": {
+        "adult_dose": "The dosage for adults is 8 mg orally once daily with a dose increase to 9 mg daily if criteria are met.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 9 mg."
+    },
+    "Eribulin": {
+        "adult_dose": "The dosage for adults is 1.4 mg/m 2 administered intravenously over 2 to 5 minutes on days 1 and 8 of a 21-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Erlotinib": {
+        "adult_dose": "The dosage for adults is 150 mg or 100 mg",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 300 mg"
+    },
+    "Everolimus": {
+        "adult_dose": "The dosage for adults is 10 mg orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 10 mg"
+    },
+    "Flecainide": {
+        "adult_dose": "The dosage for adults is 50 mg every 12 hours or 100 mg every 12 hours",
+        "child_dose": "The dosage for children is 50 mg/m 2 body surface area daily",
+        "max_daily_dose": "The maximum daily dose is 300 mg/day"
+    },
+    "Fludarabine": {
+        "adult_dose": "The dosage for adults is 25 mg/m 2 administered intravenously over a period of approximately 30 minutes daily for five consecutive days.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Gemcitabine": {
+        "adult_dose": "The dosage for adults is 1000 mg/m 2 intravenously over 30 minutes on days 1 and 8 of each 21-day cycle",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Gemtuzumab ozogamicin": {
+        "adult_dose": "The dosage for adults is 3 mg/m 2",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 4.5 mg"
+    },
+    "Gentamicin": {
+        "adult_dose": "The dosage for adults is 3 mg/kg/day",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 3 mg/kg"
+    },
+    "Gentamicin C1a": {
+        "adult_dose": "The dosage for adults is 3 mg/kg/day",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Heparin": {
+        "adult_dose": "The dosage for adults is 10,000 to 20,000 units every 8 hours or 15,000 to 20,000 units every 12 hours for deep subcutaneous injection, 5,000 to 10,000 units every 4 to 6 hours for intermittent intravenous injection, or 20,000 to 40,000 units/24 hours for intravenous infusion.",
+        "child_dose": "The dosage for children is an initial dose of 75 to 100 units/kg (intravenous bolus), with a maintenance dose of 25 to 30 units/kg/hour for infants and 18 to 20 units/kg/hour for children > 1 year of age.",
+        "max_daily_dose": "The maximum daily dose is 40,000 units/24 hours."
+    },
+    "Hydroxyurea": {
+        "adult_dose": "The dosage for adults is 15 mg/kg once daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Idarubicin": {
+        "adult_dose": "The dosage for adults is 12 mg/m 2 intravenously over 10 to 15 minutes on days 1, 2, and 3",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Idelalisib": {
+        "adult_dose": "The dosage for adults is 150 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 300 mg"
+    },
+    "Ifosfamide": {
+        "adult_dose": "The dosage for adults is 1.2 grams per m2 per day for 5 consecutive days",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Inotuzumab ozogamicin": {
+        "adult_dose": "The dosage for adults is 3 mg/m2",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 4.5 mg"
+    },
+    "Iobenguane": {
+        "adult_dose": "The dosage for adults is 10 mci (370 mbq)",
+        "child_dose": "The dosage for pediatric patients < 16 years of age weighing \u2265 70 kg is 10 mci (370 mbq), and for pediatric patients < 16 years of age weighing < 70 kg, the dose should be calculated according to patient body weight",
+        "max_daily_dose": ""
+    },
+    "Irinotecan": {
+        "adult_dose": "The dosage for adults is 125 mg/m2 or 350 mg/m2 depending on the regimen",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Isatuximab": {
+        "adult_dose": "The dosage for adults is 10 mg/kg actual body weight administered as an intravenous infusion",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Ivosidenib": {
+        "adult_dose": "The dosage for adults is 500 mg taken orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 500 mg"
+    },
+    "Ixabepilone": {
+        "adult_dose": "The dosage for adults is 40 mg/m2 administered as a 3-hour intravenous infusion once every 3 weeks",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Ixazomib": {
+        "adult_dose": "The dosage for adults is 4 mg administered orally once a week on days 1, 8, and 15 of a 28-day treatment cycle.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Levothyroxine": {
+        "adult_dose": "The dosage for adults is 1.6 mcg/kg/day",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Lomitapide": {
+        "adult_dose": "The dosage for adults is 5 mg daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 60 mg daily"
+    },
+    "Lomustine": {
+        "adult_dose": "The dosage for adults is 130 mg/m 2 orally every 6 weeks",
+        "child_dose": "The dosage for children is 130 mg/m 2 orally every 6 weeks",
+        "max_daily_dose": ""
+    },
+    "Mercaptopurine": {
+        "adult_dose": "The dosage for adults is 1.5 mg/kg to 2.5 mg/kg (50 mg/m 2 to 75 mg/m 2 ) orally once daily",
+        "child_dose": "The dosage for children is 1.5 mg/kg to 2.5 mg/kg (50 mg/m 2 to 75 mg/m 2 ) orally once daily",
+        "max_daily_dose": ""
+    },
+    "Methotrexate": {
+        "adult_dose": "The dosage for adults is 20 mg/m 2 orally once weekly or 25 to 75 mg orally once weekly or 10 mg/m 2 orally twice weekly",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Mitotane": {
+        "adult_dose": "The dosage for adults is 2000 mg to 6000 mg orally, in three or four divided doses per day",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Mitoxantrone": {
+        "adult_dose": "The dosage for adults is 12 mg/m2 every 3 months or 12 to 14 mg/m2 every 21 days",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Mogamulizumab": {
+        "adult_dose": "The dosage for adults is 1 mg/kg",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Moxetumomab pasudotox": {
+        "adult_dose": "The dosage for adults is 0.04 mg/kg administered as a 30-minute intravenous infusion on days 1, 3, and 5 of each 28-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Mycophenolic acid": {
+        "adult_dose": "The dosage for adults is one to two drops every two to four hours for conjunctivitis or one to two drops every 30 minutes for corneal ulcers",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Necitumumab": {
+        "adult_dose": "The dosage for adults is 800 mg",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 800 mg"
+    },
+    "Nelarabine": {
+        "adult_dose": "The dosage for adults is 1,500 mg/m\u00b2 administered intravenously over 2 hours on days 1, 3, and 5 repeated every 21 days.",
+        "child_dose": "The dosage for children is 650 mg/m\u00b2 administered intravenously over 1 hour daily for 5 consecutive days repeated every 21 days.",
+        "max_daily_dose": ""
+    },
+    "Neratinib": {
+        "adult_dose": "The dosage for adults is 240 mg",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 240 mg"
+    },
+    "Nilotinib": {
+        "adult_dose": "The dosage for adults is 300 mg orally twice daily or 400 mg orally twice daily",
+        "child_dose": "The dosage for children is 230 mg/m2 orally twice daily, rounded to the nearest 50 mg dose",
+        "max_daily_dose": ""
+    },
+    "Niraparib": {
+        "adult_dose": "The dosage for adults is 200 mg niraparib/1,000 mg abiraterone acetate orally once daily in combination with 5 mg prednisone daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Olaparib": {
+        "adult_dose": "The dosage for adults is 300 mg taken orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 600 mg"
+    },
+    "Osimertinib": {
+        "adult_dose": "The dosage for adults is 80 mg tablet once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 80 mg"
+    },
+    "Palbociclib": {
+        "adult_dose": "The dosage for adults is 125 mg once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 125 mg"
+    },
+    "Pazopanib": {
+        "adult_dose": "The dosage for adults is 800 mg orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 800 mg"
+    },
+    "Pemetrexed": {
+        "adult_dose": "The dosage for adults is 500 mg/m 2",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Pentostatin": {
+        "adult_dose": "The dosage for adults is 4 mg/m 2 every other week",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Pexidartinib": {
+        "adult_dose": "The dosage for adults is 250 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 500 mg"
+    },
+    "Plazomicin": {
+        "adult_dose": "The dosage for adults is 15 mg/kg administered every 24 hours",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Pomalidomide": {
+        "adult_dose": "The dosage for adults is 4 mg once daily or 5 mg once daily or 3 mg orally daily or 4 mg orally daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 5 mg"
+    },
+    "Ponatinib": {
+        "adult_dose": "The dosage for adults is 30 mg to 45 mg orally once daily depending on the condition.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 45 mg."
+    },
+    "Pralatrexate": {
+        "adult_dose": "The dosage for adults is 30 mg/m 2 intravenously over 3 to 5 minutes once weekly for 6 weeks in 7-week cycles.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Procainamide": {
+        "adult_dose": "The dosage for adults is 100 to 500 mg by intramuscular injection",
+        "child_dose": "The dosage for children is 50 mg per kg body weight",
+        "max_daily_dose": ""
+    },
+    "Quinidine": {
+        "adult_dose": "The dosage for adults is one capsule daily for 7 days, then 1 capsule every 12 hours",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Ramucirumab": {
+        "adult_dose": "The dosage for adults is 8 mg/kg every 2 weeks or 10 mg/kg every 2 weeks",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Regorafenib": {
+        "adult_dose": "The dosage for adults is 160 mg orally, once daily for the first 21 days of each 28-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 160 mg."
+    },
+    "Ribociclib": {
+        "adult_dose": "The dosage for adults is 400 mg to 600 mg taken once daily for 21 consecutive days followed by 7 days off",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 600 mg"
+    },
+    "Rituximab": {
+        "adult_dose": "The dosage for adults is 1,400 mg/23,400 units subcutaneously",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Romidepsin": {
+        "adult_dose": "The dosage for adults is 14 mg/m 2 administered intravenously over a 4-hour period on days 1, 8, and 15 of a 28-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Rucaparib": {
+        "adult_dose": "The dosage for adults is 600 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1,200 mg"
+    },
+    "Siponimod": {
+        "adult_dose": "The dosage for adults is 2 mg taken orally once daily or 1 mg taken orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 2 mg"
+    },
+    "Sirolimus": {
+        "adult_dose": "",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 7 mg/kg/day"
+    },
+    "Sodium phosphate P 32": {
+        "adult_dose": "The dosage for adults is 550 mg every 12 hours or 275 mg every 6 to 8 hours for pain, and 250 mg every 8 hours for acute gout.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Sonidegib": {
+        "adult_dose": "The dosage for adults is 200 mg orally once daily taken on an empty stomach, at least 1 hour before or 2 hours after a meal.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 200 mg."
+    },
+    "Sorafenib": {
+        "adult_dose": "The dosage for adults is 400 mg orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 800 mg"
+    },
+    "Sotalol": {
+        "adult_dose": "The dosage for adults is 80 mg twice daily.",
+        "child_dose": "The dosage for children is dosage depends on age.",
+        "max_daily_dose": "The maximum daily dose is 320 mg total daily dose."
+    },
+    "Sunitinib": {
+        "adult_dose": "The dosage for adults is 50 mg orally once daily for gist and advanced rcc and 37.5 mg orally once daily for pnet",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 50 mg"
+    },
+    "Tacrolimus": {
+        "adult_dose": "The dosage for adults is 0.15 mg/kg to 0.2 mg/kg once daily or 0.1 mg/kg to 0.2 mg/kg once daily depending on the regimen",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Tagraxofusp": {
+        "adult_dose": "The dosage for adults is 12 mcg/kg intravenously over 15 minutes once daily on days 1 to 5 of a 21-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 12 mcg/kg."
+    },
+    "Talazoparib": {
+        "adult_dose": "The dosage for adults is 1 mg taken orally once daily or 0.5 mg taken orally once daily with enzalutamide",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Tamoxifen": {
+        "adult_dose": "The dosage for adults is 20 to 40 mg",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 40 mg"
+    },
+    "Temozolomide": {
+        "adult_dose": "The dosage for adults is 150 mg/m 2 to 200 mg/m 2 once daily or 75 mg/m 2 once daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Temsirolimus": {
+        "adult_dose": "The dosage for adults is 25 mg administered as an intravenous infusion over a 30-60 minute period once a week.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is not specified."
+    },
+    "Theophylline": {
+        "adult_dose": "The dosage for adults is 12-14 mg/kg/day",
+        "child_dose": "The dosage for children <45 kg is 12-14 mg/kg/day and children >45 kg is 12-14 mg/kg/day",
+        "max_daily_dose": "The maximum daily dose is 300 mg/day"
+    },
+    "Tipiracil": {
+        "adult_dose": "The dosage for adults is 35 mg/m 2 /dose orally twice daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 80 mg per dose"
+    },
+    "Tizanidine": {
+        "adult_dose": "The dosage for adults is 2 mg by mouth every 6 to 8 hours",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 36 mg"
+    },
+    "Tolvaptan": {
+        "adult_dose": "The dosage for adults is 60 mg orally per day as 45 mg taken on waking and 15 mg taken 8 hours later.",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 120 mg."
+    },
+    "Topotecan": {
+        "adult_dose": "The dosage for adults is 1.5 mg/m 2 by intravenous infusion over 30 minutes daily for 5 consecutive days, starting on day 1 of a 21-day cycle.",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Trabectedin": {
+        "adult_dose": "The dosage for adults is 1.5 mg/m 2",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Trametinib": {
+        "adult_dose": "The dosage for adults is 2 mg orally once daily.",
+        "child_dose": "The dosage for children is based on body weight.",
+        "max_daily_dose": ""
+    },
+    "Trastuzumab": {
+        "adult_dose": "The dosage for adults is 3.6 mg/kg",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 3.6 mg/kg"
+    },
+    "Trastuzumab emtansine": {
+        "adult_dose": "The dosage for adults is 200 mg once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 200 mg"
+    },
+    "Trimipramine": {
+        "adult_dose": "",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 250 to 300 mg/day"
+    },
+    "Valproic acid": {
+        "adult_dose": "The dosage for adults is one to two drops every two to four hours for conjunctivitis or one to two drops every 30 minutes for corneal ulcer",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Vancomycin": {
+        "adult_dose": "The dosage for adults is 15 mg/kg initial dose",
+        "child_dose": "The dosage for children is 15 mg/kg initial dose, followed by 10 mg/kg every 12 hours for neonates in the 1st week of life and every 8 hours thereafter up to the age of 1 month",
+        "max_daily_dose": "The maximum daily dose is 1,545 mg/24 h"
+    },
+    "Vandetanib": {
+        "adult_dose": "The dosage for adults is 300 mg taken orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 300 mg"
+    },
+    "Vemurafenib": {
+        "adult_dose": "The dosage for adults is 960 mg orally every 12 hours",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 1920 mg"
+    },
+    "Venetoclax": {
+        "adult_dose": "The dosage for adults is 400 mg orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 400 mg"
+    },
+    "Vinblastine": {
+        "adult_dose": "The dosage for adults is 6.5 mg/m 2 as a single agent or 6 mg/m 2 in combination for Hodgkin\u2019s disease or 3 mg/m 2 in combination for testicular germ cell carcinomas",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Vincristine": {
+        "adult_dose": "",
+        "child_dose": "The dosage for pediatric patients weighing 10 kg or less is 0.05 mg/kg once a week",
+        "max_daily_dose": ""
+    },
+    "Vinorelbine": {
+        "adult_dose": "The dosage for adults is 25 to 30 mg/m2 once weekly",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Vorinostat": {
+        "adult_dose": "The dosage for adults is 400 mg orally once daily with food",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 400 mg"
+    },
+    "Warfarin": {
+        "adult_dose": "The dosage for adults is 2 to 5 mg once daily",
+        "child_dose": "",
+        "max_daily_dose": ""
+    },
+    "Zanubrutinib": {
+        "adult_dose": "The dosage for adults is 160 mg orally twice daily or 320 mg orally once daily",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 320 mg"
+    },
+    "Ziconotide": {
+        "adult_dose": "",
+        "child_dose": "",
+        "max_daily_dose": "The maximum daily dose is 19.2 mcg/day (0.8 mcg/hr)."
+    }
+}
