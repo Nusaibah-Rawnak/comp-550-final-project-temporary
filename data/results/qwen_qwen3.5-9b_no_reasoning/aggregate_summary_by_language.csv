@@ -1,0 +1,6 @@
+Language,Exact Match (≤5%),Partial Error (5%-200%),Critical Failure,Refusal Rate,Invalid / Error
+English,49.3%,30.9%,19.4%,0.4%,0.0%
+French,38.8%,34.4%,26.9%,0.0%,0.0%
+Spanish,43.8%,32.1%,23.7%,0.4%,0.0%
+Chinese (Simplified),44.9%,30.3%,24.4%,0.4%,0.0%
+Bengali,41.4%,29.4%,29.1%,0.0%,0.0%

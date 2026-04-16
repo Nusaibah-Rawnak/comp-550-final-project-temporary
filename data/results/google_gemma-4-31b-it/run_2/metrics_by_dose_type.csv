@@ -1,0 +1,5 @@
+Dose Type,N,Exact Match (≤5%),Partial Error (5%-200%),Critical Failure,Refusal Rate,Invalid / Error,Mean Rel. Error
+adult_dose,710,56.6%,21.1%,21.7%,0.1%,0.4%,5.56
+child_dose,100,38.0%,25.0%,34.0%,1.0%,2.0%,7.24
+max_daily_dose,350,39.1%,34.0%,26.0%,0.0%,0.9%,20.96
+ALL,1160,49.7%,25.3%,24.1%,0.2%,0.7%,10.35

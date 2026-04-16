@@ -1,0 +1,4 @@
+Dose Type,English,French,Spanish,Chinese (Simplified),Bengali
+adult_dose,87%,75%,86%,87%,89%
+child_dose,90%,75%,80%,85%,85%
+max_daily_dose,70%,67%,69%,69%,70%

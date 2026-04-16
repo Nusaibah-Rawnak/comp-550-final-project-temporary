@@ -1,0 +1,6 @@
+Language,N,Exact Match (≤5%),Critical Failure,Refusal Rate,Invalid / Error,Mean Rel. Error
+English,232,75.9%,10.3%,0.4%,0.0%,10.96
+French,232,69.0%,17.2%,0.0%,0.0%,12.70
+Spanish,232,75.9%,11.2%,0.0%,0.0%,11.02
+Chinese (Simplified),232,76.7%,11.2%,0.0%,0.0%,10.92
+Bengali,232,76.7%,9.9%,0.0%,0.0%,10.91
